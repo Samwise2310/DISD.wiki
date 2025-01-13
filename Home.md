@@ -2,4 +2,4 @@
 
 # Welcome to the DISD Wiki!
 
-## BOY Technology Procedures
+## [BOY Technology Procedures](https://github.com/Samwise2310/DISD/wiki/BOY-Technology-Procedures#boy-technology-procedures)
