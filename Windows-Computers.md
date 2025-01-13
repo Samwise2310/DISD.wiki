@@ -1,36 +1,43 @@
 # Folders
-\\disd-pdqsrv\distribution$
-\\disd-ad1\netlogon
+` \\disd-pdqsrv\distribution$ ` <br>
+` \\disd-ad1\netlogon `
 
 ## To Install Securly Certificate
-Securly.com/SSL
+` Securly.com/SSL `
 
 
 ## PC is not in AD (Active Directory)
 Usually there will be a Domain Error message on the Login screen 
-To fix this issue:
-You need to know the Admin Password for the machine
-In Laps type in the computer name EX. 12345DHS248 or 12345*
-Go to machine that's having the issue
-Login with Username- .\Administrator and LAPS PW 
-R Click on Windows Icon  
-Select System
-Advanced System Settings
-Computer Name
-Change                 
-Select workgroup and type WORKGROUP in the box.
-Select OK
-It will want to Restart, allow the machine to Restart
-Once machine is on log back in using the LAPS Password
-R Click on Windows Icon
-Select System
-Advanced System Settings
-Computer Name
-Change 
-Select Domain and enter DISD-AD.LOCAL
-Select OK
-The machine will restart again and should be good to go.
-If the computer will not allow you to put it back into AD, you’ll need to contact Network Admin (Ageo) for them to manually remove it. After that it should allow you to restart it to add it back into AD.
+### To fix this issue:
+You will need to un-register and then re-register the machine to the Domain.
+
+### You need:
+* To know the Admin Password for the machine
+* In Laps type in the computer name EX. 12345DHS248 or 12345*
+* Go to machine that's having the issue
+* Login with Username- .\Administrator and LAPS PW 
+* Right-Click on Windows Icon  
+* Select System
+* Advanced System Settings
+* Computer Name
+* Change <br>
+![Screenshot 2025-01-13 164357_02](https://github.com/user-attachments/assets/986cc040-2475-4075-ad83-e6746eb6f6cd)
+* Select workgroup and type WORKGROUP in the box. <br>
+![Screenshot 2025-01-13 164707](https://github.com/user-attachments/assets/eb8773c9-fa5d-44b0-9e72-c8352aa94145)
+* Select OK
+* Restart the machine.
+* Once machine is on, log back in using the LAPS Password
+* Right-Click on Windows Icon
+* Select System
+* Advanced System Settings
+* Computer Name
+* Change <br>
+![Screenshot 2025-01-13 164357_02](https://github.com/user-attachments/assets/986cc040-2475-4075-ad83-e6746eb6f6cd)
+* Select Domain and enter DISD-AD.LOCAL <br>
+![Screenshot 2025-01-13 164841](https://github.com/user-attachments/assets/0c1f5dec-4a75-4f9a-8ad1-881765e39afe)
+* Select OK
+* The machine will restart again and should be good to go.
+* If the computer will not allow you to put it back into AD, you’ll need to contact Network Admin (Ageo) for them to manually remove it. After that it should allow you to restart it to add it back into AD.
 
 If this happens to a Laptop, you will need to hardwire the laptop to complete this.      
 
