@@ -4,6 +4,16 @@
 
 * ## [BOY Technology Procedures](https://github.com/Samwise2310/DISD/wiki/BOY-Technology-Procedures#boy-technology-procedures)
 
-* ## [EOY Technology Procedures](https://github.com/Samwise2310/DISD/wiki/End-Of-Year-Technol9)
+* ## [EOY Technology Procedures](https://github.com/Samwise2310/DISD/wiki/End-Of-Year-Technolgy)
 
 * ## [Summer Technology Procedures](https://github.com/Samwise2310/DISD/wiki/Summer-Technology-Procedures)
+
+* ## [Chromebook Notes](https://github.com/Samwise2310/DISD/wiki/Chromebooks)
+
+* ## [IFP Notes](https://github.com/Samwise2310/DISD/wiki/Interactive-Flat-Panels-(IFP))
+
+* ## [Discard Process](https://github.com/Samwise2310/DISD/wiki/Discard-Process)
+
+* ## [Windows Machines](https://github.com/Samwise2310/DISD/wiki/Windows-Computers)
+
+* ## [uniFLOW](https://github.com/Samwise2310/DISD/wiki/uniFLOW)
