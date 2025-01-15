@@ -1,10 +1,11 @@
 # Powerwashing a Chromebook
 If you have a Chromebook that isn't performing as it normally should, the first step in trouble shooting would be to perform a Powerwash on the device. A Powerwash is similar to a factory reset. It clears the memory, cache, and resets all settings back to policy defined default. If a Chromebook is now working correctly a Powerwash will resolve most common issues. 
 
-### There are 2 ways this can be done:
-(Do not log in. If you are logged in, you must log out before starting the Powerwash process)
+## There are 2 ways this can be done:
+_(Note: You must not be logged into the Chromebook for these steps to work. If you are logged in, you must first log out before starting the Powerwash process)_
 ### Option 1
-` Press & hold Ctrl, Alt, Shift, and then press the R key `
+` Press & hold Ctrl, Alt, Shift, and then press the R key ` <br>
+_(Note: Make sure keyboard is set to English US if you press this key combination and the Chromebook does not start Powerwashing)_
 * Click Powerwash
 * Choose Continue (If you do not choose continue fast enough there will be a pop-up for Screenreader, when this pop-up appears just close the Screenreader prompt and continue to the next step)
 * Once the Powerwash is complete choose 'Get Started'
@@ -13,7 +14,7 @@ If you have a Chromebook that isn't performing as it normally should, the first 
 * You should now be finished Powerwashing your device. You will want to check to make sure the device is enrolled in the enterprise enrollment, if the device fails to automatically re-enroll itself, you will need to go through those steps manually here [How to Enroll a new Chromebook](https://github.com/Samwise2310/DISD/wiki/New-Chromebook-Enrollment)
 
 ### Option 2
-* Press & Hold Ctrl, Alt, then press the D key.
+` Press & Hold Ctrl, Alt, then press the D key. `
 * Press Enter
 * Press Enter
 * Once the Powerwash is complete choose 'Get Started'
