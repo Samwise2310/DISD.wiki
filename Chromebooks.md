@@ -1,34 +1,34 @@
-# [How to Enroll a new Chromebook](https://github.com/Samwise2310/DISD/wiki/New-Chromebook-Enrollment)
-
 # Powerwashing a Chromebook
+If you have a Chromebook that isn't performing as it normally should, the first step in trouble shooting would be to perform a Powerwash on the device. A Powerwash is similar to a factory reset. It clears the memory, cache, and resets all settings back to policy defined default. If a Chromebook is now working correctly a Powerwash will resolve most common issues. 
 
--Powerwashing is similar to a factory reset. It clears the memory and resets most
-settings to default. If a Chromebook is not working correctly, a Powerwash often fixes the problem.
+### There are 2 ways this can be done:
+(Do not log in. If you are logged in, you must log out before starting the Powerwash process)
+### Option 1
+` Press & hold Ctrl, Alt, Shift, and then press the R key `
+* Click Powerwash
+* Choose Continue (If you do not choose continue fast enough there will be a pop-up for Screenreader, when this pop-up appears just close the Screenreader prompt and continue to the next step)
+* Once the Powerwash is complete choose 'Get Started'
+* Choose a Wi-Fi network (DISD-Chromebooks)
+* When the 'Enterprise Enrollment Complete' screen appears click 'Done'
+* You should now be finished Powerwashing your device. You will want to check to make sure the device is enrolled in the enterprise enrollment, if the device fails to automatically re-enroll itself, you will need to go through those steps manually here [How to Enroll a new Chromebook](https://github.com/Samwise2310/DISD/wiki/New-Chromebook-Enrollment)
 
-There are 2 ways this can be done: (Do not log in. If logged in you must log out before starting the Powerwash steps.)
+### Option 2
+* Press & Hold Ctrl, Alt, then press the D key.
+* Press Enter
+* Press Enter
+* Once the Powerwash is complete choose 'Get Started'
+* Choose a Wi-Fi network (DISD-Chromebooks)
+* When the 'Enterprise Enrollment Complete' screen appears click 'Done'
+* You should now be finished Powerwashing your device. You will want to check to make sure the device is enrolled in the enterprise enrollment, if the device fails to automatically re-enroll itself, you will need to go through those steps manually here [How to Enroll a new Chromebook](https://github.com/Samwise2310/DISD/wiki/New-Chromebook-Enrollment)
 
-Press ctrl, alt, shift, r all at the same time
 
-*** if a reset button appears click reset
-Click Powerwash
-Click Continue
-Click Close for the screenreader
-Click Get Started
-Choose Chromebook Wi-Fi
-Click Done
 
-OR
+# ChromeOS Recovery
+If a Chromebook still won't work as intended, or has issues re-enrolling after a Powerwash, you can also try re-installing ChromeOS onto the Chromebook. This step takes longer than a Powerwash and will only fix certain issues. This is most commonly done when the Chromebook puts itself into recovery mode due to OS corruption but can happen for a multitude of reasons.
+### To force a Chromebook into Recovery mode
+` Press and hold Esc, Refresh, and then press the power button `
 
-Press Esc, Refresh, and power key at the same time
-
-You can insert a recovery USB or Press Ctrl, Alt, d key at the same time
-Press Enter
-Press Enter
-Click “Get Started”
-Choose Chromebook Wi-Fi
-Enter Chromebook Wi-Fi Password 
-Click “Done”
-
+[Creating Recovery Media for ChromeOS (Coming Soon)](https://github.com/Samwise2310/DISD/wiki/New-Chromebook-Enrollment)
 
 # If Chromebook won’t Power On: 
 
@@ -42,3 +42,5 @@ Make sure the device is plugged into the charger. Hold down the Refresh and Powe
 - If the damage was done on purpose an administrator will get involved because the student will then need to pay for repairs. 
 -Once you get the replacement part(s) you'll repair the device and return it back to the classroom.
 
+
+# [How to Enroll a new Chromebook](https://github.com/Samwise2310/DISD/wiki/New-Chromebook-Enrollment)
