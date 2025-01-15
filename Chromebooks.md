@@ -1,3 +1,5 @@
+# [How to Enroll a new Chromebook](https://github.com/Samwise2310/DISD/wiki/New-Chromebook-Enrollment)
+
 # Powerwashing a Chromebook
 
 -Powerwashing is similar to a factory reset. It clears the memory and resets most
