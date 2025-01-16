@@ -7,9 +7,9 @@
 * Ctrl  Alt  E
 * “CHECK THE TOP OF THE SCREEN” make sure you see
 Chrome > enterprise enrollment at the top before you log in.
-* Log in using
-username:  002@broncomail.net
-password:  *******
+* Log in using <br>
+username:  campusEnrollmentCode@broncomail.net <br>
+password:  ******* <br>
 * Sign in
 * Done
 Check the bottom on the login screen to make sure it says
