@@ -19,4 +19,4 @@
 * Remove the "Intel Graphics Software" version 25.26.1602.0
 <img width="1060" height="832" alt="Screenshot 2025-07-30 211837" src="https://github.com/user-attachments/assets/913e67ea-0419-4c6f-af15-382c0ba29874" />
 
-### If you need to setup/calibrate the touch of the IFP visit this guide. 
+### If you need to setup/calibrate the touch of the IFP visit [this guide](https://github.com/Samwise2310/DISD/wiki/Setting-up-touch-input-on-an-IFP). 
