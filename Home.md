@@ -10,7 +10,7 @@
 
 * ## [Chromebook Notes](https://github.com/Samwise2310/DISD/wiki/Chromebooks)
 
-* ## [IFP Notes](https://github.com/Samwise2310/DISD/wiki/Interactive-Flat-Panels-(IFP))
+* ## [IFP Notes](https://github.com/Samwise2310/DISD/wiki/IFP-Display-Issues-with-new-Dell-Pro-Slim-QCS1250-Desktops)
 
 * ## [Discard Process](https://github.com/Samwise2310/DISD/wiki/Discard-Process)
 
