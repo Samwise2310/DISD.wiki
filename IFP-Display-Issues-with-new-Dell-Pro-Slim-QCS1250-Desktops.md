@@ -19,4 +19,7 @@
 # Desktop should start displaying to the IFP!
 
 ******
+# If the computer does not have the "[Intel Graphics Software](https://apps.microsoft.com/detail/9P8K5G2MWW6Z?hl=en-us&gl=US&ocid=pdpshare)" then you can go to the Microsoft Store to install it. 
+
+******
 # If you need to setup/calibrate the touch of the IFP visit [this guide](https://github.com/Samwise2310/DISD/wiki/Setting-up-touch-input-on-an-IFP). 
