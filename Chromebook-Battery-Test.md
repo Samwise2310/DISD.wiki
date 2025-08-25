@@ -2,7 +2,7 @@
 
 * Log-in to the Chromebook as yourself
 
-* Press Ctrl+Alt+T on the keyboard, this will bring up `crosh` which is the terminal on a Chromebook
+* Press Ctrl+Alt+T on the keyboard, this will bring up `crosh` which is the command shell on a Chromebook
 
 * type `battery_test` and press enter
 <img width="1366" height="768" alt="Chromebook_batteryTest_command" src="https://github.com/user-attachments/assets/125c0dea-739b-4e63-8ec0-b2789dfd4715" />
